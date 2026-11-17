@@ -1,3 +1,6 @@
+0.014_007	2026-11-16	T. R. Wyant
+    Drop doubled comma in the special cache specification.
+
 0.014_006	2026-11-11	T. R. Wyant
     Remove ::Cache::File from t/basic.t.
 
