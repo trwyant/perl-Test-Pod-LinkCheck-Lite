@@ -301,7 +301,7 @@ sub _init_allow_man_spaces {
 	    my ( undef, %arg ) = @_;
 	    return My_MemCache->new( %arg );
 	},
-	CACHE_LOC_USER->qq,, sub {
+	CACHE_LOC_USER->qq, sub {
 	    my ( $self, %arg ) = @_;
 	    unless ( defined $user_loc ) {
 		$user_loc = HAS_USABLE_FILE_HOMEDIR ?
